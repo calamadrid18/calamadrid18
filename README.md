@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Cristian Lamadrid 👋
 
-<!--
-**calamadrid18/calamadrid18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Mechanical Engineer turned Full Stack Developer  
+📍 Vancouver, BC, Canada  
+🌎 Originally from Colombia  
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend:** React · JavaScript · HTML5 · CSS3  
+**Backend:** Node.js · Express  
+**Databases:** MongoDB · PostgreSQL  
+**Tools:** Docker · Git · GitHub  
+
+## 🚀 About Me
+
+Mechanical Engineer with a passion for software development.
+I combine analytical thinking from engineering with modern web technologies
+to build robust and scalable applications.
+
+Currently focused on full stack development with React and Node.js.
+
+## 📊 GitHub Stats
+
+![Cristian's GitHub Stats](https://github-readme-stats.vercel.app/api?username=calamadrid18&show_icons=true&theme=dark)
